@@ -24,9 +24,30 @@ header {
 .btn-primary {
   background-color: blue;
   color: white;
+  align-items: center;
 }
-
 .hero {
   text-align: center;
   padding: 2rem;
 }
+.feature{
+  align-items: center;
+  display:inline-block;
+  justify-content: space-between;
+  background-color: whitesmoke;
+  border-color: black;
+  max-height: 1rem;
+  max-width: 4;
+  font-size:medium;
+  padding: 12rem;
+  border-bottom: color grey;
+}
+.conclusion{
+  text-align: center;
+  background-color: whitesmoke;
+}
+
+  
+  
+   
+
